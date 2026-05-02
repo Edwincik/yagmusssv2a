@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İyi Ki Doğdun Yağmurum</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Arka plan müziği -->
+    <audio id="bgMusic" loop>
+        <source src="33pa.mp3" type="audio/mpeg">
+        Tarayıcınız ses öğesini desteklemiyor.
+    </audio>
+
+    <!-- Mektup Ekranı (Giriş) -->
+    <div id="envelope-wrapper">
+        <div class="envelope" id="envelope">
+            <div class="front"></div>
+            <div class="top"></div>
+            <div class="card">
+                <div class="card-text">
+                    <p>Canım Yağmurum,</p>
+                    <p>Mektubu açmak için tıkla ❤️</p>
+                </div>
+            </div>
+        </div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Ana İçerik (Mektup açıldıktan sonra) -->
+    <div id="main-content" class="hidden">
+        <div class="music-control">
+            <button id="musicToggle"><i class="fas fa-volume-up"></i></button>
+        </div>
+        <header>
+            <h1 class="animate-title">İyi Ki Doğdun Yağmurum! 🎂</h1>
+            <p class="subtitle">Hayatımın anlamı, en güzel hediyem...</p>
+        </header>
+
+        <main>
+            <section class="message-section">
+                <div class="glass-card">
+                    <h2>Seninle Her An Bir Mucize</h2>
+                    <p>Bugün sadece senin doğum günün değil, benim için dünyanın en güzel gününün yıl dönümü. Varlığınla hayatıma renk, ruhuma huzur katıyorsun. Seninle geçen her saniye benim için çok kıymetli.</p>
+                    <p>Yeni yaşında tüm dileklerin gerçek olsun, yüzündeki o eşsiz gülümseme hiç eksik olmasın. Seni çok seviyorum sevgilim.</p>
+                    <div class="signature">- Poyraz'ın ❤️</div>
+                </div>
+            </section>
+
+            <section class="cat-memorial">
+                <div class="memorial-card">
+                    <img src="kedi.png" alt="Gölge" class="cat-img">
+                    <p class="memorial-text">Unutmadık Gölge...</p>
+                </div>
+            </section>
+        </main>
+
+        <div class="floating-hearts"></div>
+        <div id="rain-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
